@@ -1,0 +1,92 @@
+[
+  {
+    "id": 1,
+    "name": "AuraBuds Pro ANC Wireless",
+    "category": "Electronics",
+    "price": 18500,
+    "rating": 4.9,
+    "stock": 13,
+    "image": "/images/aurabuds.jpg",
+    "description": "Active noise-cancelling studio earbuds with 36-hour charging case, spatial audio, and matte obsidian finish."
+  },
+  {
+    "id": 2,
+    "name": "Chronos Gold Smart Watch",
+    "category": "Electronics",
+    "price": 34900,
+    "rating": 4.8,
+    "stock": 9,
+    "image": "/images/smartwatch.jpg",
+    "description": "AMOLED sapphire-glass timepiece with 14-day battery, heart-rate telemetry, and brushed champagne bezel."
+  },
+  {
+    "id": 3,
+    "name": "Lumina Portable Desk Lamp",
+    "category": "Electronics",
+    "price": 4650,
+    "rating": 4.6,
+    "stock": 22,
+    "image": "/images/desklamp.jpg",
+    "description": "USB-C rechargeable warm-amber architectural lamp with stepless touch dimming for serene evening workspaces."
+  },
+  {
+    "id": 4,
+    "name": "Ceylon Heritage Silk Scarf",
+    "category": "Fashion",
+    "price": 6800,
+    "rating": 4.9,
+    "stock": 18,
+    "image": "/images/silkscarf.jpg",
+    "description": "Hand-finished mulberry silk wrap featuring subtle geometric monogram borders in deep emerald and gold."
+  },
+  {
+    "id": 5,
+    "name": "Colombo Tailored Leather Tote",
+    "category": "Fashion",
+    "price": 24500,
+    "rating": 4.8,
+    "stock": 7,
+    "image": "/images/leathertote.jpg",
+    "description": "Full-grain vegetable-tanned leather tote with padded 14-inch laptop sleeve and brass hardware."
+  },
+  {
+    "id": 6,
+    "name": "Solstice Polarized Sunglasses",
+    "category": "Fashion",
+    "price": 4200,
+    "rating": 4.5,
+    "stock": 25,
+    "image": "/images/sunglasses.jpg",
+    "description": "Lightweight acetate frames with UV400 polarized amber lenses designed for tropical sunlight."
+  },
+  {
+    "id": 7,
+    "name": "Kandy Sandalwood Reed Diffuser",
+    "category": "Home & Living",
+    "price": 3950,
+    "rating": 4.7,
+    "stock": 29,
+    "image": "/images/diffuser.jpg",
+    "description": "Artisanal botanical home fragrance blending Ceylon sandalwood, white tea, and bergamot in smoked glass."
+  },
+  {
+    "id": 8,
+    "name": "Serene Porcelain Tea Set",
+    "category": "Home & Living",
+    "price": 12400,
+    "rating": 4.9,
+    "stock": 10,
+    "image": "/images/teaset.jpg",
+    "description": "Six-piece fine bone porcelain teapot and cup collection accented with hand-painted 24k gold rims."
+  },
+  {
+    "id": 9,
+    "name": "Velvet Woven Throw Blanket",
+    "category": "Home & Living",
+    "price": 8900,
+    "rating": 4.7,
+    "stock": 16,
+    "image": "/images/throwblanket.jpg",
+    "description": "Breathable organic cotton-linen luxury throw in warm ivory and charcoal herringbone weave."
+  }
+]

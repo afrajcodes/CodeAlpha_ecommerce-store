@@ -1,0 +1,12 @@
+[
+  {
+    "id": 1,
+    "name": "Demo Customer",
+    "email": "demo@example.com",
+    "passwordHash": "$2a$10$S7W0NhnEJn78xNclzF8.eey9sulRjt3BJxDidxn7LrsoQ5AUINGhq",
+    "phone": "+94 77 123 4567",
+    "address": "42 Galle Face Center Road, Colombo 03, Sri Lanka",
+    "createdAt": "2026-10-10T08:00:00.000Z"
+  }
+]
+

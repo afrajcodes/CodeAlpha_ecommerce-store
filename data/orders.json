@@ -1,0 +1,46 @@
+[
+  {
+    "orderId": "AL-LK-042621-386",
+    "userId": null,
+    "customerName": "afraj",
+    "customerEmail": "afraj@gmail.com",
+    "phone": "0741331883",
+    "shippingAddress": "main street Kalmunai",
+    "paymentMethod": "COD",
+    "paymentStatus": "Pending (Cash on Delivery)",
+    "currency": "LKR",
+    "items": [
+      {
+        "productId": 7,
+        "name": "Kandy Sandalwood Reed Diffuser",
+        "image": "/images/diffuser.svg",
+        "price": 3950,
+        "quantity": 1,
+        "itemTotal": 3950
+      },
+      {
+        "productId": 8,
+        "name": "Serene Porcelain Tea Set",
+        "image": "/images/teaset.svg",
+        "price": 12400,
+        "quantity": 1,
+        "itemTotal": 12400
+      },
+      {
+        "productId": 1,
+        "name": "AuraBuds Pro ANC Wireless",
+        "image": "/images/aurabuds.svg",
+        "price": 18500,
+        "quantity": 1,
+        "itemTotal": 18500
+      }
+    ],
+    "subtotal": 34850,
+    "discount": 0,
+    "shippingFee": 0,
+    "tax": 1743,
+    "grandTotal": 36593,
+    "orderStatus": "Confirmed & Processing",
+    "createdAt": "2026-12-02T08:44:02.621Z"
+  }
+]
