@@ -14,8 +14,10 @@ app.use(cors());
 app.use(express.json());
 app.use(express.static(path.join(__dirname, 'public')));
 
-// Data directory and paths
-const DATA_DIR = path.join(__dirname, 'data');
+// Data directory and paths (use writable /tmp on Vercel serverless)
+const SEED_DATA_DIR = path.join(__dirname, 'data');
+const IS_VERCEL = Boolean(process.env.VERCEL);
+const DATA_DIR = IS_VERCEL ? path.join('/tmp', 'auraluxe-data') : SEED_DATA_DIR;
 const PRODUCTS_FILE = path.join(DATA_DIR, 'products.json');
 const USERS_FILE = path.join(DATA_DIR, 'users.json');
 const ORDERS_FILE = path.join(DATA_DIR, 'orders.json');
@@ -28,8 +30,13 @@ if (!fs.existsSync(DATA_DIR)) {
 function readData(filePath, defaultData = []) {
   try {
     if (!fs.existsSync(filePath)) {
-      fs.writeFileSync(filePath, JSON.stringify(defaultData, null, 2), 'utf-8');
-      return defaultData;
+      const seedFile = path.join(SEED_DATA_DIR, path.basename(filePath));
+      if (IS_VERCEL && fs.existsSync(seedFile)) {
+        fs.copyFileSync(seedFile, filePath);
+      } else {
+        fs.writeFileSync(filePath, JSON.stringify(defaultData, null, 2), 'utf-8');
+        return defaultData;
+      }
     }
     const content = fs.readFileSync(filePath, 'utf-8');
     return JSON.parse(content || '[]');
@@ -415,10 +422,14 @@ app.get('*', (req, res) => {
   res.sendFile(path.join(__dirname, 'public', 'index.html'));
 });
 
-// Start Server
-app.listen(PORT, () => {
-  console.log(`=========================================`);
-  console.log(`✨ AuraLuxe Store Server is running on:`);
-  console.log(`   http://localhost:${PORT}`);
-  console.log(`=========================================`);
-});
+// Start Server when run directly; export app for Vercel serverless
+if (require.main === module) {
+  app.listen(PORT, () => {
+    console.log(`=========================================`);
+    console.log(`✨ AuraLuxe Store Server is running on:`);
+    console.log(`   http://localhost:${PORT}`);
+    console.log(`=========================================`);
+  });
+}
+
+module.exports = app;
